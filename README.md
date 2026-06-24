@@ -1,3 +1,11 @@
+**Video link:** [https://nagarro-my.sharepoint.com/:v:/p/ankush02/IQCQbiWSqFn_RbIpsh0UPA4EAR2UMIsciEWOZifCMC8TsHI?e=np7rW5](https://nagarro-my.sharepoint.com/:v:/p/ankush02/IQCQbiWSqFn_RbIpsh0UPA4EAR2UMIsciEWOZifCMC8TsHI?e=np7rW5)
+
+**Docker Link:** [https://hub.docker.com/repositories/ankushagarwal1994](https://hub.docker.com/repositories/ankushagarwal1994)
+
+**Git link:** [https://github.com/ankush02nagarro/nagpKubeCtl/tree/main](https://github.com/ankush02nagarro/nagpKubeCtl/tree/main)
+
+---
+
 # Kubernetes Home Assignment — Multi-Tier Application on GKE
 
 A two-tier product records application deployed on **Google Kubernetes Engine (GKE)**. The API tier is a Flask microservice; the database tier is PostgreSQL with persistent storage and seed data.
