@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  labels:
+    app: api-tier
+data:
+  DB_HOST: "db-service"
+  DB_PORT: "5432"
+  DB_NAME: "products_db"
+  DB_USER: "postgres"
